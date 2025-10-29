@@ -1,16 +1,11 @@
 def add(n : str )->int:
-    if n == '':
+    if n is None:
         return 0
-    if n == '0,0':
+    s = n.strip()
+    if s == '':
         return 0
-    if n == '0,1':
-        return 1
-    if n == '1,0':
-        return 1
-    if n == '1,1':
-        return 2
-    if n == '2,0':
-        return 2
-    if n == '2,1':
-        return 3
-    return int(n)
+    parts = [p.strip() for p in s.split(',') if p.strip !='']
+    if len(parts) == 0:
+        return 0
+    n = [int(p) for p in parts]
+    return sum(n)

@@ -23,6 +23,7 @@ from src.string_calculator import add
     ('1,1', 2),
     ('2,0', 2),
     ('2,1', 3),
+    ('30,50', 80),
 ])
 def test_n_returns_correct_result(n, result):
     actual_result = add(n)
