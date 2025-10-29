@@ -1,2 +1,3 @@
 def add(n : str )->int:
-    pass
+    return 0
+
