@@ -28,4 +28,7 @@ from src.string_calculator import add
 def test_n_returns_correct_result(n, result):
     actual_result = add(n)
     assert actual_result == result
+def test_calculator_raises_valueerror_if_more_than_two_numbers():
+    with pytest.raises(ValueError):
+        add("1,2,3")
 
